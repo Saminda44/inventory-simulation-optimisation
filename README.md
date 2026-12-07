@@ -1,5 +1,7 @@
 # Inventory Simulation-Optimisation
 
+[![CI](https://github.com/Saminda44/inventory-simulation-optimisation/actions/workflows/ci.yml/badge.svg)](https://github.com/Saminda44/inventory-simulation-optimisation/actions/workflows/ci.yml) ![Python 3.12](https://img.shields.io/badge/python-3.12-blue) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE) [![Part of Spare Parts AI](https://img.shields.io/badge/portfolio-Spare%20Parts%20AI-17314f)](https://github.com/Saminda44/spare-parts-ai)
+
 How much buffer stock should each spare part carry? This project answers that the way an
 operations-research team would: sample hundreds of possible futures, replay ordering
 rules month by month through them, and choose each part's buffer so the whole parts list
