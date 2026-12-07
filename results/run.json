@@ -1,0 +1,43 @@
+{
+  "load": {
+    "mode": "demo"
+  },
+  "calibration": {
+    "parts": 351,
+    "coverage_80pct_band": 0.815,
+    "below_band": 0.057,
+    "above_band": 0.128
+  },
+  "on_demand": {
+    "parts_on_demand": 49,
+    "share_of_parts": 0.122,
+    "share_of_demand_units": 0.021,
+    "share_of_demand_value": 0.014
+  },
+  "stocked_parts": 351,
+  "abc_counts": {
+    "C": 154,
+    "B": 108,
+    "A": 89
+  },
+  "class_prices": {
+    "A": "target 98.0% not reachable within the 6-month cap: maximum fill",
+    "B": "target 95.0%: lambda 3,988.5 per unit served",
+    "C": "target 90.0%: lambda 932.8 per unit served"
+  },
+  "class_prices_today": {
+    "A": "target 87.8%: lambda 3,099.3 per unit served",
+    "B": "target 87.0%: lambda 1,052.5 per unit served",
+    "C": "target 83.4%: lambda 422.1 per unit served"
+  },
+  "paths": 200,
+  "months": 24,
+  "rules": {
+    "lead_time": 4,
+    "review": 1,
+    "moq": 1.0,
+    "pack": 1.0,
+    "warmup": 5,
+    "reforecast_months": 6
+  }
+}

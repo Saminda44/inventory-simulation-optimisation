@@ -1,0 +1,6 @@
+rule,stock_value,fill_all,fill_A,target_A,fill_B,target_B,fill_C,target_C,buffer_months_median,orders_per_part,stock_vs_thumb,meets_all_targets,passes_gate,dominates_today
+Rule of thumb: 2 months,12630133,0.8644,0.8754,0.98,0.8674,0.95,0.8317,0.9,2.0,11.7,0.0,False,False,True
+Fill-rate rule (normal),23321680,0.944,0.9545,0.98,0.9457,0.95,0.9142,0.9,4.3,11.1,0.8465,False,False,False
+"Optimised: today's service in every class, least stock",10200191,0.8637,0.8738,0.98,0.8681,0.95,0.8315,0.9,1.5,12.0,-0.1924,False,False,True
+"Optimised: today's stock, most service",12662542,0.9116,0.8842,0.98,0.9451,0.95,0.9389,0.9,4.0,11.26,0.0026,False,False,True
+Optimised: ABC fill targets,28174732,0.9493,0.97,0.98,0.9479,0.95,0.8972,0.9,4.0,11.12,1.2308,False,False,False
